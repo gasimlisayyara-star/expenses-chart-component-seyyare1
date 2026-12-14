@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expenses chart component</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="balance">
+        <div>
+          <p class="balance-title">My balance</p>
+          <p class="balance-amount">$921.48</p>
+        </div>
+
+        <svg width="72" height="48" viewBox="0 0 72 48" aria-hidden="true">
+          <circle cx="48" cy="24" r="24" fill="#382314" />
+          <circle
+            cx="24"
+            cy="24"
+            r="23"
+            fill="none"
+            stroke="#fff"
+            stroke-width="2"
+          />
+        </svg>
+      </section>
+
+      <section class="spending">
+        <h1>Spending - Last 7 days</h1>
+
+        <div id="chart" class="chart"></div>
+
+        <hr />
+
+        <div class="summary">
+          <div>
+            <p class="summary-label">Total this month</p>
+            <p class="summary-total">$478.33</p>
+          </div>
+          <div class="summary-right">
+            <p class="summary-percent">+2.4%</p>
+            <p class="summary-label">from last month</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
